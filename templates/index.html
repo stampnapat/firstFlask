@@ -8,7 +8,13 @@
 </head>
 
 <body>
-  <p>Hello! This is my first template.</p>
+  <p>hello {{name}} </p>
+  this {{time}} .
+  <ul>
+    {% for item in news_items %}
+    <li>{{ item.title }}</li>
+    {% endfor %}
+  </ul>
 
 
 </body>
